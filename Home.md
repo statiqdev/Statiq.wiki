@@ -11,7 +11,7 @@ Wyam is a simple to use, highly modular, and extremely configurable static conte
     * [[Installation|Library Installation]]
     * [[Configuration|Library Configuration]]
     * [[Execution|Library Execution]]
-  * Examples
+  * [[Examples]]
 * [[Modules]]
   * [[Core Modules]]
   * [[Markdown]]

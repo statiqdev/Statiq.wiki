@@ -8,7 +8,7 @@
     * [[Installation|Library Installation]]
     * [[Configuration|Library Configuration]]
     * [[Execution|Library Execution]]
-  * Examples
+  * [[Examples]]
 * [[Modules]]
   * [[Core Modules]]
   * [[Markdown]]

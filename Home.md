@@ -3,10 +3,10 @@ Wyam is a simple to use, highly modular, and extremely configurable static conte
 # Documentation
 * **Getting Started**
   * [[Concepts]]
-  * **Command-Line Usage**
-    * [[Installation|Command-Line Installation]]
-    * [[Configuration|Command-Line Configuration]]
-    * [[Execution|Command-Line Execution]]
+  * **Command Line Usage**
+    * [[Installation|Command Line Installation]]
+    * [[Configuration|Command Line Configuration]]
+    * [[Execution|Command Line Execution]]
   * **Library Usage**
     * [[Installation|Library Installation]]
     * [[Configuration|Library Configuration]]
